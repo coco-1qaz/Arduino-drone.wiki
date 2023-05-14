@@ -1,4 +1,3 @@
-# bill of materials
 This page lists everything you need to build arduino drone, along with purchasing links from popular vendors.
 
 Some of the parts are 3D printed. We provide the STL files needed to print these parts.
